@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Textural Simulations in Noise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Textural Simulations in Noise</h1>
+            <p>Create dynamic textures using advanced noise algorithms and interact with them in real-time.</p>
+        </header>
+
+        <main>
+            <section class="canvas-wrapper">
+                <canvas id="noiseCanvas" width="800" height="600" aria-label="Noise texture canvas"></canvas>
+            </section>
+
+            <section class="controls">
+                <h2>Controls</h2>
+                <label for="scaleRange">Noise Scale:</label>
+                <input type="range" id="scaleRange" min="1" max="200" value="100" aria-labelledby="scaleRange" aria-describedby="scaleDescription">
+                <span id="scaleDescription">Adjust the scale of the noise texture.</span>
+                <br>
+
+                <label for="colorPicker">Base Color:</label>
+                <input type="color" id="colorPicker" value="#ff69b4" aria-labelledby="colorPicker" aria-describedby="colorDescription">
+                <span id="colorDescription">Select the base color for the noise texture.</span>
+                <br>
+
+                <label for="resetButton">Reset:</label>
+                <button id="resetButton" aria-label="Reset parameters to default values">Reset to Default</button>
+                <br>
+
+                <label for="pauseButton">Pause:</label>
+                <button id="pauseButton" aria-label="Pause or resume the animation">Pause Animation</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>Created by: Generative Art Enthusiast</p>
+        </footer>
+    </div>
+
+    <script src="noise.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
